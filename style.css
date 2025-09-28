@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+    background-color: #ebebeb;
+}
+
+.name{
+    background-color: #212948;
+    text-align: center;
+    height:300px;
+    color:white;
+    padding-top:125px;
+    border-radius: 0px;
+}
+
+.name h1{
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.name p{
+    font-style: italic;
+}
+
+.about1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about{
+    text-align: center;
+    background-color: #97c7f1;
+    height:200px;
+    width:80%;
+    padding:45px;
+    margin:40px 0px 0px 0px;
+}
+
+.about h3{
+    font-size: 30px;
+}
+
+.about p{
+    font-size: 18px;
+    background-color: #fff;
+    height:60px;
+    padding:10px;
+    margin:15px 0px;
+}
+
+.education1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.education{
+    text-align: center;
+    background-color: rgb(254, 217, 223);
+    height:300px;
+    width:80%;
+    padding:45px;
+    margin:40px 0px 0px 0px;
+}
+
+.education h3{
+    font-size: 30px;
+}
+
+.education p{
+    background-color: #fff;
+    font-size: 18px;
+    margin:20px 0px;
+    height:50px;
+    padding:15px;
+}
+
+.skills1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skills{
+    text-align:center;
+    background-color: rgb(247, 220, 172);
+    height:360px;
+    width:80%;
+    padding:45px;
+    margin:40px 0px 0px 0px;
+}
+
+.skills h3{
+    font-size: 30px;
+}
+
+.skills p{
+    background-color: #fff;
+    font-size: 18px;
+    margin:20px 0px;
+    height:50px;
+    padding:15px;
+    font-weight: 700;
+}
+
+.project1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project{
+    text-align:center;
+    background-color: rgb(247, 172, 172);
+    height:360px;
+    width:80%;
+    padding:45px;
+    margin:40px 0px 0px 0px;
+}
+
+.project h3{
+    font-size: 30px;
+}
+
+.project p{
+    background-color: #fff;
+    font-size: 18px;
+    margin:20px 0px;
+    height:50px;
+    padding:15px;
+    font-style: italic;
+}
+
+.contact1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact{
+    text-align:center;
+    background-color: rgb(231, 247, 172);
+    height:360px;
+    width:80%;
+    padding:45px;
+    margin:40px 0px 40px 0px;
+}
+
+.contact h3{
+    font-size: 30px;
+}
+
+.contact p{
+    background-color: #fff;
+    font-size: 18px;
+    margin:20px 0px;
+    height:50px;
+    padding:15px;
+}
+
+footer{
+    background-color: #212948;
+    font-size: 15px;
+    color:white;
+    height:70px;
+    text-align: center;
+    padding:30px;
+    border-radius: 0px;
+}    
+
+
+
+
+
+
